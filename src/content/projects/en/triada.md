@@ -1,5 +1,5 @@
 ---
-title: "Triada"
+title: "TRIADA"
 tagline: "Personal budgeting with the 50/30/20 rule."
 year: 2026
 stack:
