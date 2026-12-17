@@ -21,6 +21,7 @@ const projects = defineCollection({
       featured: z.boolean(),
       order: z.number().int(),
       cover: image(),
+      coverFit: z.enum(["cover", "contain"]).default("cover"),
       theme: z.enum(["amber", "ice", "coral", "mint", "violet"])
     })
 });

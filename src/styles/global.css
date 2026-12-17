@@ -612,6 +612,14 @@ h3 {
     filter 260ms ease;
 }
 
+.project-media--contain {
+  background: radial-gradient(ellipse at 50% 32%, #f7f5ff, color-mix(in srgb, #cbc9dc 85%, var(--card-accent)));
+}
+
+.project-media--contain img {
+  object-fit: contain;
+}
+
 .project-media:hover img,
 .project-media:focus-visible img {
   transform: scale(1.03);

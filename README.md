@@ -19,19 +19,22 @@ La idea no era solo migrar de tecnología, sino replantear por completo la estru
 
 ## Desarrollo local
 
+Usa la versión de Node.js indicada en `.nvmrc` y la de pnpm fijada en `package.json`.
+
 ```bash
-npm install
-npm run dev
+nvm use
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 La aplicación quedará disponible en `http://localhost:4321`.
 
 ## Scripts disponibles
 
-- `npm run dev`: arranca el entorno de desarrollo
-- `npm run check`: valida tipos y archivos Astro
-- `npm run build`: genera la versión de producción
-- `npm run preview`: sirve la build localmente
+- `pnpm dev`: arranca el entorno de desarrollo
+- `pnpm check`: valida tipos y archivos Astro
+- `pnpm build`: genera la versión de producción
+- `pnpm preview`: sirve la build localmente
 
 ## Estructura del proyecto
 

@@ -31,7 +31,7 @@ const { eyebrow, heading, lead, coverAltPrefix, stackAriaLabelPrefix, projects, 
       projects.map((project, index) => (
         <article class={`project-card theme-${project.data.theme}`} data-reveal style={`--reveal-delay: ${index * 100}ms`}>
           <a
-            class="project-media"
+            class:list={["project-media", { "project-media--contain": project.data.coverFit === "contain" }]}
             href={project.data.links[0].href}
             target="_blank"
             rel="noreferrer"
