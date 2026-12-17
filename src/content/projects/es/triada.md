@@ -1,5 +1,5 @@
 ---
-title: "Triada"
+title: "TRIADA"
 tagline: "Presupuesto personal con la regla 50/30/20."
 year: 2026
 stack:
